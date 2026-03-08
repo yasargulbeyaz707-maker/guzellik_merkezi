@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gülbeyaz Yaşar | Proje İlerleme Blogu</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #d4a373;
+            --secondary-color: #faedcd;
+            --text-color: #333;
+            --bg-color: #fefae0;
+            --card-bg: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+        }
+
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 4rem 2rem;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .header-content h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .header-content p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        main {
+            max-width: 900px;
+            margin: -3rem auto 3rem;
+            padding: 0 1.5rem;
+        }
+
+        .project-info {
+            background: var(--card-bg);
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            margin-bottom: 3rem;
+        }
+
+        .project-info h2 {
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+            border-bottom: 2px solid var(--secondary-color);
+            padding-bottom: 0.5rem;
+        }
+
+        .tech-stack {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .tech-badge {
+            background: var(--secondary-color);
+            padding: 0.3rem 1rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+        .timeline {
+            position: relative;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 20px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: var(--primary-color);
+        }
+
+        .blog-post {
+            background: var(--card-bg);
+            padding: 2rem;
+            border-radius: 12px;
+            margin-bottom: 2rem;
+            margin-left: 50px;
+            position: relative;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .blog-post:hover {
+            transform: translateY(-5px);
+        }
+
+        .blog-post::before {
+            content: '';
+            position: absolute;
+            left: -38px;
+            top: 25px;
+            width: 16px;
+            height: 16px;
+            background: var(--primary-color);
+            border-radius: 50%;
+            border: 4px solid var(--bg-color);
+        }
+
+        .post-date {
+            font-size: 0.85rem;
+            color: #888;
+            font-weight: 600;
+        }
+
+        .post-title {
+            color: var(--primary-color);
+            margin: 0.5rem 0;
+            font-size: 1.5rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: #888;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 600px) {
+            .header-content h1 { font-size: 1.8rem; }
+            .blog-post { margin-left: 35px; }
+            .timeline::before { left: 10px; }
+            .blog-post::before { left: -33px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-content">
+            <h1>Gülbeyaz Yaşar</h1>
+            <p>Sistem Analizi ve Tasarımı | Proje Günlüğü</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="project-info">
+            <h2>Proje: Güzellik Merkezi Randevu Takip Otomasyonu</h2>
+            <p>Bu proje, modern bir güzellik merkezinin randevu, müşteri ve stok yönetimini dijitalleştirmek amacıyla geliştirilmektedir.</p>
+            <div class="tech-stack">
+                <span class="tech-badge">Java Swing</span>
+                <span class="tech-badge">MySQL</span>
+                <span class="tech-badge">Masaüstü Uygulaması</span>
+            </div>
+        </section>
+
+        <div id="blog-posts" class="timeline">
+            <!-- Girdiler buraya gelecek -->
+            
+            <article class="blog-post">
+                <div class="post-date">Hafta 1: 8 Mart 2026</div>
+                <h3 class="post-title">Proje Başlangıcı ve Planlama</h3>
+                <div class="post-content">
+                    <p>Proje konusu belirlendi: Güzellik Merkezi Randevu Takip Otomasyonu. Temel gereksinimler analiz edildi ve teknoloji yığını (Java Swing & MySQL) seçildi.</p>
+                    <ul>
+                        <li>Gereksinim analizi yapıldı.</li>
+                        <li>Veritabanı şeması taslakları oluşturuldu.</li>
+                        <li>GitHub repo kurulumu sağlandı.</li>
+                    </ul>
+                </div>
+            </article>
+
+        </div>
+    </main>
+
+    <footer>
+        &copy; 2026 Gülbeyaz Yaşar - Tüm Hakları Saklıdır.
+    </footer>
+
+</body>
+</html>
